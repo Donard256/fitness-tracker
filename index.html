@@ -1,1 +1,14 @@
-<!DOCTYPE html>\n<html lang="en">\n<head>\n    <meta charset="UTF-8">\n    <meta name="viewport" content="width=device-width, initial-scale=1.0">\n    <title>Fitness Tracker</title>\n    <link rel="stylesheet" href="styles.css">\n</head>\n<body>\n    <header>\n        <h1>Fitness Tracker Application</h1>\n        <nav>\n            <ul>\n                <li><a href="#workouts">Workouts</a></li>\n                <li><a href="#meals">Meals</a></li>\n                <li><a href="#progress">Progress</a></li>\n                <li><a href="#about">About</a></li>\n            </ul>\n        </nav>\n    </header>\n    <main>\n        <section id="workouts">\n            <h2>Your Workouts</h2>\n            <p>Track your workouts here.</p>\n            <!-- Form or table for workouts can go here -->\n        </section>\n        <section id="meals">\n            <h2>Your Meals</h2>\n            <p>Log your meals here.</p>\n            <!-- Form or table for meals can go here -->\n        </section>\n        <section id="progress">\n            <h2>Your Progress</h2>\n            <p>View your progress over time.</p>\n            <!-- Chart or progress stats can go here -->\n        </section>\n        <section id="about">\n            <h2>About This App</h2>\n            <p>This fitness tracker application helps you monitor your workouts and meals.</p>\n        </section>\n    </main>\n    <footer>\n        <p>&copy; 2026 Fitness Tracker. All rights reserved.</p>\n    </footer>\n</body>\n</html>
+<nav>
+    <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><button id="deleteButton">Delete All Data</button></li>
+    </ul>
+</nav>
+
+<script>
+    document.getElementById('deleteButton').addEventListener('click', function() {
+        localStorage.clear();
+        alert('All localStorage data has been cleared!');
+    });
+</script>
